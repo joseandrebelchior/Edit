@@ -1,5 +1,5 @@
 /* Rede primeiro (para receber atualizações); sem internet, usa a cópia guardada. */
-const CACHE = 'apexsquad-v3';
+const CACHE = 'apexsquad-v4';
 const SHELL = ['./', 'index.html', 'config.js', 'app.js', 'app.css', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'];
 
 self.addEventListener('install', (event) => {
